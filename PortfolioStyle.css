@@ -426,7 +426,10 @@ margin-right: -20vb;
     
     }  
 
-
+     .gallery2 {
+        margin-left: 12vb;
+        width: 100%;
+    }
 
 }
 
@@ -446,12 +449,15 @@ margin-right: -20vb;
     }
 
 
-    .gallery{
+    .gallery, .gallery2 {
 
         display: block;
         margin: 0 auto;
         
     }
+
+   
+    
     .gallery img, .gallery video {
         width: 100%;
         height: auto;
@@ -490,7 +496,15 @@ margin-right: -20vb;
     margin-bottom: -80px; 
     padding-bottom: 84px;      
 
-} }   
+}
+
+ .gallery2 img {
+        width: 85%;
+        height: auto;
+        margin: auto;
+        margin-bottom: 5px;
+    }
+}   
 
 
 /* icons */
